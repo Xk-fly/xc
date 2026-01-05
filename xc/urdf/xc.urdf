@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="xc">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="2.43370668211568 0.647583818746845 0.7245081743427"
+        rpy="0 0 0" />
+      <mass
+        value="272.156314937053" />
+      <inertia
+        ixx="30.8291494113566"
+        ixy="-0.982256011169683"
+        ixz="-0.00271603699284641"
+        iyy="86.1703454728963"
+        iyz="-0.00820289563777571"
+        izz="57.72372588621" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="lj1">
+    <inertial>
+      <origin
+        xyz="-1.7688E-06 1.0453E-06 -0.0073088"
+        rpy="0 0 0" />
+      <mass
+        value="0.62227" />
+      <inertia
+        ixx="0.0035088"
+        ixy="-1.6802E-09"
+        ixz="1.7878E-08"
+        iyy="0.0035088"
+        iyz="-9.8687E-09"
+        izz="0.0060409" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_lj1"
+    type="continuous">
+    <origin
+      xyz="2.0289 -1.3363 0.6406"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lj1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="lj2">
+    <inertial>
+      <origin
+        xyz="-1.5436E-06 -1.3559E-06 -0.0073088"
+        rpy="0 0 0" />
+      <mass
+        value="0.62227" />
+      <inertia
+        ixx="0.0035088"
+        ixy="8.3849E-09"
+        ixz="1.494E-08"
+        iyy="0.0035088"
+        iyz="1.3921E-08"
+        izz="0.0060409" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_lj2"
+    type="continuous">
+    <origin
+      xyz="2.0289 -0.11233 0.6406"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="base_link" />
+    <child
+      link="lj2" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="lj3">
+    <inertial>
+      <origin
+        xyz="1.3762E-07 -2.05E-06 -0.0073088"
+        rpy="0 0 0" />
+      <mass
+        value="0.62227" />
+      <inertia
+        ixx="0.0035088"
+        ixy="-1.0483E-08"
+        ixz="-1.9658E-09"
+        iyy="0.0035088"
+        iyz="2.0326E-08"
+        izz="0.0060409" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="bese_lj3"
+    type="continuous">
+    <origin
+      xyz="2.9389 -1.3363 0.6406"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lj3" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="lj4">
+    <inertial>
+      <origin
+        xyz="-1.9436E-06 6.6609E-07 -0.0073088"
+        rpy="0 0 0" />
+      <mass
+        value="0.62227" />
+      <inertia
+        ixx="0.0035088"
+        ixy="3.1663E-09"
+        ixz="1.9504E-08"
+        iyy="0.0035088"
+        iyz="-6.0499E-09"
+        izz="0.0060409" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://xc/meshes/lj4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base_lj4"
+    type="continuous">
+    <origin
+      xyz="2.9389 -0.11233 0.6406"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="base_link" />
+    <child
+      link="lj4" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>
